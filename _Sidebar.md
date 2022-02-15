@@ -1,4 +1,4 @@
 # Оглавление
 
-- [Главная](Home.md)
-- [Git](Git.md)
+- [Главная](wiki/Home)
+- [Git](wiki/Git)
