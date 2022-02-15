@@ -1,3 +1,3 @@
 # Оглавление
 
-- [Git](wiki/Git)
+- [Git](Git)

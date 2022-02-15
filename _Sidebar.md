@@ -1,4 +1,4 @@
 # Оглавление
 
-- [Главная](wiki/Home)
-- [Git](wiki/Git)
+- [Главная](Home)
+- [Git](Git)
